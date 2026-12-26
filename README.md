@@ -1,3 +1,69 @@
+<!-- SECOURSES:START -->
+<div align="center">
+
+# Rerender A Video: Turn a Real Video Into Anime With AI
+
+**Changes the style of a whole video from one text prompt while the frames stay consistent. SECourses has 1-click installers for Windows and RunPod with the models included.**
+
+<a href="https://www.patreon.com/posts/89457537"><img src="https://img.shields.io/badge/Patreon-Get%20the%20files-F96854?style=for-the-badge&amp;logo=patreon&amp;logoColor=white" alt="Rerender A Video 1-Click Windows Installer: Turn Videos Into Anime"></a>
+<a href="https://furkangozukara.com/apps/rerender-a-video-1-click-windows-installer-turn-videos-into-anime/"><img src="https://img.shields.io/badge/Guide-furkangozukara.com-0EA5E9?style=for-the-badge&amp;logo=readthedocs&amp;logoColor=white" alt="Guide on furkangozukara.com"></a>
+<a href="https://www.youtube.com/watch?v=a8oeCFyM5gA"><img src="https://img.shields.io/badge/YouTube-SECourses-C50C0C?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="SECourses video tutorial on YouTube"></a>
+<a href="https://discord.com/servers/software-engineering-courses-secourses-772774097734074388"><img src="https://img.shields.io/badge/Discord-Community-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="SECourses Discord community"></a>
+
+</div>
+
+> [!IMPORTANT]
+> **This repository is made to be only used by SECourses Patreon members.** Get the 1-click installer, the files and every update from this Patreon post: **[Rerender A Video 1-Click Windows Installer: Turn Videos Into Anime](https://www.patreon.com/posts/89457537)**
+>
+> Not a member, or want to use this repository in another way? Ask me through [the About page of furkangozukara.com](https://furkangozukara.com/about/).
+>
+> Original project: [williamyang1991/Rerender_A_Video](https://github.com/williamyang1991/Rerender_A_Video)
+
+Rerender A Video is a SIGGRAPH Asia 2023 research project. It redraws key frames with Stable Diffusion and ControlNet and then carries the new look over to the frames in between, so the video flickers less.
+
+The SECourses Windows installer downloads the original repository, sets up its own Python environment, adds a compiled EbSynth and fetches four Stable Diffusion models. The project is from 2023; for new work, look at the current video models in our ComfyUI and SwarmUI presets.
+
+## 📺 Video tutorials
+
+<table>
+<tr>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=a8oeCFyM5gA"><img src="https://img.youtube.com/vi/a8oeCFyM5gA/maxresdefault.jpg" width="100%" alt="Turn Your Videos Into Anime on Your Own PC: 1-Click Rerender A Video Installer for Windows (2023)"></a><br><a href="https://www.youtube.com/watch?v=a8oeCFyM5gA"><b>Turn Your Videos Into Anime on Your Own PC: 1-Click Rerender A Video Installer for Windows (2023)</b></a><br><a href="https://furkangozukara.com/videos/turn-your-videos-into-anime-on-your-own-pc-1-click-rerender-a-video/">Chapters, notes and transcript</a></td>
+<td width="50%" align="center" valign="top"><a href="https://www.youtube.com/watch?v=cVf9Qf_pKks"><img src="https://img.youtube.com/vi/cVf9Qf_pKks/maxresdefault.jpg" width="100%" alt="Turn Your Real Videos Into Anime or 3D Animation With AI: Rerender A Video on RunPod (2023)"></a><br><a href="https://www.youtube.com/watch?v=cVf9Qf_pKks"><b>Turn Your Real Videos Into Anime or 3D Animation With AI: Rerender A Video on RunPod (2023)</b></a><br><a href="https://furkangozukara.com/videos/turn-your-real-videos-into-anime-or-3d-animation-with-ai-rerender-a/">Chapters, notes and transcript</a></td>
+</tr>
+</table>
+
+## 📖 Guides on furkangozukara.com
+
+- [Rerender A Video 1-Click Windows Installer: Turn Videos Into Anime](https://furkangozukara.com/apps/rerender-a-video-1-click-windows-installer-turn-videos-into-anime/): Rerender A Video turns a video into anime with 1 click; this auto Windows installer sets it up in its own venv and downloads 4 Stable Diffusion models.
+- [AI Video Generation and Animation Apps](https://furkangozukara.com/topics/ai-video/): Local and cloud AI video: Wan, FramePack, LTX, Ovi, CogVideoX, MiniMax H3, Henge video studio, talking avatars and lip sync, with 1-click installers and tutorials.
+- [Best Local AI Video Model 2026: MiniMax H3 vs LTX-2.5 vs Wan 2.2](https://furkangozukara.com/guides/best-local-ai-video-model-minimax-h3-ltx-2-5-wan-2-2/): One photo, one prompt, three models on our RTX 5090: MiniMax H3, LTX-2.5 and Wan 2.2 times, VRAM and frames, picks by VRAM, free ComfyUI and SwarmUI setup.
+
+## 🧩 Related SECourses apps and posts
+
+- **[Rerender A Video RunPod Installer: 1-Click Video to Anime](https://www.patreon.com/posts/91039997)**: Rerender A Video turns videos into anime-style animation; this RunPod auto installer sets up the web UI, compiled EbSynth and three ready models. ([guide](https://furkangozukara.com/apps/rerender-a-video-runpod-installer-1-click-video-to-anime/))
+- **[ComfyUI Auto Installer: 1-Click Windows, Linux & Cloud With Presets](https://www.patreon.com/posts/105023709)**: ComfyUI auto installer that sets up Sage Attention, Triton, xFormers and Flash Attention in one click, with ready presets for image, video and lip sync models. ([guide](https://furkangozukara.com/apps/comfyui-auto-installer-1-click-windows-linux-cloud-with-presets/))
+- **[Henge 1-Click Video Studio: Character Swap, Motion Transfer, Head Swap](https://www.patreon.com/posts/174217342)**: Henge uses MiniMax H3 to swap characters, transfer motion, swap heads and sharpen videos; a 12 second Character Swap took about 4 minutes on an RTX 5090. ([guide](https://furkangozukara.com/apps/henge-1-click-video-studio-character-swap-motion-transfer-head-swap/))
+
+## ❓ Questions and answers
+
+**How do I install Rerender A Video on Windows?**
+
+Use `install_large_vram.bat` from the [installer post on Patreon](https://www.patreon.com/posts/89457537). The models it downloads take 32.2 GB of disk space.
+
+**Can I run Rerender A Video without a strong GPU?**
+
+Yes, on a rented cloud GPU. The [RunPod installer](https://www.patreon.com/posts/91039997) sets up the same web interface there.
+
+## 🔗 SECourses links
+
+[Patreon](https://www.patreon.com/c/SECourses) · [furkangozukara.com](https://furkangozukara.com/) · [YouTube](https://www.youtube.com/@SECourses) · [Discord](https://discord.com/servers/software-engineering-courses-secourses-772774097734074388) · [Stable Diffusion and generative AI hub](https://github.com/FurkanGozukara/Stable-Diffusion) · [About Dr. Furkan Gözükara](https://furkangozukara.com/about/)
+
+---
+
+## Original project README
+
+<!-- SECOURSES:END -->
+
 # Rerender A Video - Official PyTorch Implementation
 
 ![teaser](https://github.com/williamyang1991/Rerender_A_Video/assets/18130694/aa7dc164-dab7-43f4-a46b-758b34911f16)
