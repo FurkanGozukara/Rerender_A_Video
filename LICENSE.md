@@ -1,3 +1,16 @@
+## SECourses notice
+
+This repository is made to be only used by SECourses Patreon members.
+It must be used together with the related Patreon post:
+https://www.patreon.com/posts/89457537
+
+For any other use, ask me first through the About page of furkangozukara.com:
+https://furkangozukara.com/about/
+
+Original project: https://github.com/williamyang1991/Rerender_A_Video (original text kept below unchanged).
+
+---
+
 # S-Lab License 1.0
 
 Copyright 2023 S-Lab
